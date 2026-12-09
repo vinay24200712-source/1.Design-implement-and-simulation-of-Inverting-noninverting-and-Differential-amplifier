@@ -137,6 +137,7 @@ output graph:
     <img width="1536" height="472" alt="WhatsApp Image 2026-07-30 at 9 11 57 AM (2)" src="https://github.com/user-attachments/assets/8b9cc114-ead9-4e89-a9c5-3f1aeaa3f1d2" />
   **CIRCUIT and Waveform**
   
+<img width="1372" height="381" alt="WhatsApp Image 2026-07-30 at 9 11 57 AM (1)" src="https://github.com/user-attachments/assets/ba3e6893-2519-4e1f-9c08-d50306d6013f" />
 
 **RESULT:**
 Thus the Inverting, Non-Inverting and Differential Amplifiers are designed and simulated performance was successfully tested using op-amp IC 741 and LT SPICE.
