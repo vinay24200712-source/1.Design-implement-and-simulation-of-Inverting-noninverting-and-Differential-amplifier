@@ -121,7 +121,8 @@ output graph:
 
   **TABULATION:**
 
-<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/06c35851-909b-4c8e-aa5e-4db9ed566e2a" />
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/50d8c0d9-4025-4f68-a64b-1cdad938863c" />
+
 
 **LT-SPICE Tool:PROCEDURE:**
 •	Double click on LT-Spice icon.
