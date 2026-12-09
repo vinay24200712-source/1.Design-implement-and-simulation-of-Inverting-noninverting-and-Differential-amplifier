@@ -107,12 +107,20 @@ output graph:
 
   **DIFFERENTIAL AMPLIFIER:**
   **CIRCUIT DIAGRAM**
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/be9efed0-28de-4d7a-acb5-d873a710176d" />
 
 
   **MODEL GRAPH:**
 
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/cf711010-af8a-46a8-a690-0cf11e6369df" />
+
+output graph:
+
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/a3e6a7d5-45ad-4021-8e3c-399f2aefae52" />
 
   **TABULATION:**
+
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/06c35851-909b-4c8e-aa5e-4db9ed566e2a" />
 
 **LT-SPICE Tool:PROCEDURE:**
 •	Double click on LT-Spice icon.
