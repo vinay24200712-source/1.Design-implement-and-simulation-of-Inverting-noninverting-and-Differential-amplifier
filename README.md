@@ -98,9 +98,12 @@ output graph:
 
 
   **MODEL GRAPH:**
-
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/a20cd187-b89c-4434-85fc-0f92187c68e9" />
+output graph:
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/d0ab62e1-c087-40f6-9d6f-873c5b23bbf1" />
 
   **TABULATION:**
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/56f1bdf8-e0e3-4f5c-b20f-f62dbdf993c4" />
 
   **DIFFERENTIAL AMPLIFIER:**
   **CIRCUIT DIAGRAM**
