@@ -77,6 +77,7 @@ Choose R1 = 1kΩ, Rf=10kΩ
 
 **INVERTING AMPLIFIER:**
   **CIRCUIT DIAGRAM**
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/777a9d37-3aff-459a-b04b-4c3aafb6aca3" />
 
 
   **MODEL GRAPH:**
