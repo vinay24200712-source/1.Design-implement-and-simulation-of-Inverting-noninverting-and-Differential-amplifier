@@ -91,9 +91,10 @@ output graph:
 
 
 **MODEL CALCULATION:**
-
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/4ea4cf29-4ebe-488e-9d60-fcabe0438f71" />
 **NON INVERTING AMPLIFIER:**
   **CIRCUIT DIAGRAM**
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/c9a222c5-f62f-4086-b3d6-f1d159145a69" />
 
 
   **MODEL GRAPH:**
